@@ -1,0 +1,61 @@
+EmployeeID,Age,Gender,Department,JobRole,MonthlyIncome,Attrition,Education,YearsAtCompany,HireDate
+E001,25,Male,Sales,Sales Executive,4200,Yes,Bachelor,1,2023-02-10
+E002,31,Female,HR,HR Manager,6500,No,Master,5,2019-06-15
+E003,29,Male,IT,Data Analyst,5800,No,Bachelor,3,2021-01-20
+E004,41,Female,Finance,Accountant,7200,No,Master,8,2016-09-12
+E005,27,Male,IT,Support Engineer,4600,Yes,Bachelor,2,2022-04-05
+E006,36,Female,Sales,Manager,9000,No,MBA,7,2017-11-01
+E007,33,Male,Operations,Supervisor,6100,No,Bachelor,4,2020-03-18
+E008,24,Female,IT,Developer,5000,Yes,Bachelor,1,2023-07-09
+E009,39,Male,Finance,Analyst,7000,No,Master,9,2015-08-30
+E010,28,Female,Sales,Sales Executive,4300,No,Bachelor,2,2022-01-11
+E011,30,Male,HR,Recruiter,4800,Yes,Bachelor,2,2022-05-22
+E012,45,Female,Operations,Manager,9800,No,MBA,12,2012-10-14
+E013,26,Male,IT,Developer,5200,No,Bachelor,2,2022-06-06
+E014,34,Female,Finance,Accountant,6900,No,Master,6,2018-12-19
+E015,37,Male,Sales,Manager,8800,No,MBA,8,2016-02-28
+E016,23,Female,HR,Coordinator,3900,Yes,Bachelor,1,2023-09-01
+E017,32,Male,IT,Data Analyst,6100,No,Master,5,2019-04-17
+E018,29,Female,Operations,Supervisor,5900,No,Bachelor,3,2021-07-25
+E019,42,Male,Finance,Manager,10500,No,MBA,11,2013-03-03
+E020,27,Female,Sales,Sales Executive,4400,Yes,Bachelor,2,2022-08-08
+E021,35,Male,IT,Developer,6800,No,Master,6,2018-05-05
+E022,31,Female,HR,Recruiter,5100,No,Bachelor,4,2020-09-09
+E023,38,Male,Operations,Manager,9200,No,MBA,9,2015-11-11
+E024,26,Female,Finance,Analyst,5600,Yes,Bachelor,2,2022-10-10
+E025,40,Male,Sales,Manager,9300,No,MBA,10,2014-01-15
+E026,28,Female,IT,Support Engineer,4700,No,Bachelor,3,2021-03-12
+E027,33,Male,HR,HR Manager,7600,No,Master,7,2017-07-07
+E028,24,Female,Operations,Coordinator,4100,Yes,Bachelor,1,2023-01-19
+E029,36,Male,Finance,Accountant,7100,No,Master,8,2016-06-16
+E030,29,Female,Sales,Sales Executive,4500,No,Bachelor,3,2021-12-01
+E031,27,Male,IT,Developer,5400,Yes,Bachelor,2,2022-02-14
+E032,43,Female,Operations,Manager,9900,No,MBA,13,2011-04-04
+E033,34,Male,Finance,Analyst,6800,No,Master,6,2018-08-21
+E034,25,Female,HR,Coordinator,4000,Yes,Bachelor,1,2023-05-05
+E035,37,Male,Sales,Manager,8900,No,MBA,9,2015-09-09
+E036,30,Female,IT,Data Analyst,6000,No,Master,4,2020-10-10
+E037,32,Male,Operations,Supervisor,6200,No,Bachelor,5,2019-02-02
+E038,28,Female,Finance,Accountant,6400,No,Bachelor,4,2020-06-06
+E039,41,Male,Sales,Manager,9500,No,MBA,11,2013-12-12
+E040,26,Female,IT,Support Engineer,4800,Yes,Bachelor,2,2022-11-11
+E041,29,Male,HR,Recruiter,5000,No,Bachelor,3,2021-01-01
+E042,44,Female,Operations,Manager,10100,No,MBA,14,2010-07-07
+E043,35,Male,Finance,Analyst,7300,No,Master,7,2017-03-03
+E044,24,Female,Sales,Sales Executive,4200,Yes,Bachelor,1,2023-08-08
+E045,38,Male,IT,Developer,7000,No,Master,8,2016-01-20
+E046,31,Female,HR,HR Manager,7800,No,Master,6,2018-04-14
+E047,27,Male,Operations,Coordinator,4300,Yes,Bachelor,2,2022-09-09
+E048,39,Female,Finance,Manager,9900,No,MBA,10,2014-05-05
+E049,33,Male,Sales,Sales Executive,5200,No,Bachelor,5,2019-09-19
+E050,28,Female,IT,Data Analyst,5900,No,Master,3,2021-06-30
+E051,26,Male,HR,Coordinator,4100,Yes,Bachelor,2,2022-03-03
+E052,42,Female,Operations,Manager,10300,No,MBA,12,2012-12-12
+E053,34,Male,Finance,Accountant,7000,No,Master,6,2018-02-02
+E054,25,Female,Sales,Sales Executive,4300,Yes,Bachelor,1,2023-04-04
+E055,36,Male,IT,Developer,6900,No,Master,7,2017-10-10
+E056,30,Female,HR,Recruiter,5200,No,Bachelor,4,2020-01-15
+E057,32,Male,Operations,Supervisor,6300,No,Bachelor,5,2019-11-11
+E058,27,Female,Finance,Analyst,5700,Yes,Bachelor,2,2022-07-07
+E059,40,Male,Sales,Manager,9400,No,MBA,10,2014-08-08
+E060,29,Female,IT,Support Engineer,4900,No,Bachelor,3,2021-05-05
